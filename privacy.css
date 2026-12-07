@@ -1,0 +1,25 @@
+@font-face {
+  font-family: "Titillium Web";
+  src: url("../fonts/titillium-web-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Titillium Web";
+  src: url("../fonts/titillium-web-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+:root { color-scheme: light dark; }
+body {
+  max-width: 70ch;
+  margin: 0 auto;
+  padding: 1.5rem clamp(1rem, 5vw, 3rem) 4rem;
+  font: 1.125rem/1.6 "Titillium Web", system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+header { border-bottom: 1px solid GrayText; padding-bottom: 1rem; }
+h1, h2 { line-height: 1.2; margin: 1.4em 0 .45em; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); }
+p { margin: .6em 0; }
+.stato { border-inline-start: .2rem solid currentColor; padding-inline-start: 1rem; }
